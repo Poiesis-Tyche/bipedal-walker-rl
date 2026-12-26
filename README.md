@@ -21,3 +21,9 @@ python evaluate.py --no-render --seeds 1 3 5 7 9
 
 预训练策略来自 [LinHao-city/BipedalWalker-V3](https://github.com/LinHao-city/BipedalWalker-V3)。仓库保留[上游 MIT 许可](LICENSE-upstream)。
 
+## 作者
+
+| 姓名 | 学号 |
+| --- | --- |
+| HuYunjia | 2552189 |
+
